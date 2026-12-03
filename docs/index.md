@@ -3,7 +3,7 @@ layout: home
 title: Детская Онлайн-школа Бисероплетения
 ---
 
-<!-- ═══════════════ HERO-ФОТО С ЛОГОТИПОМ ═══════════════ -->
+<!-- ═══════════════ ТУТ БЫЛ NERU WIKI ═══════════════ -->
 
 <div class="hero-photo">
   <img src="/images/title.jpg" alt="" class="hero-photo__bg" />
